@@ -51,8 +51,8 @@ I am a PhD candidate at The Hong Kong Polytechnic University, supervised by [Pro
 
 <div class="news-list">
   <div class="news-item">
-    <div class="news-date">2023 – 2026</div>
-    <div class="news-text">Teaching Assistant at PolyU for <em>Sustainable Buildings</em> (2023/24) and <em>HVACR</em> (2025/26).</div>
+    <div class="news-date">2024 – 2026</div>
+    <div class="news-text">Teaching Assistant at PolyU for <em>HVACR</em> (2024/25) and <em>Sustainable Buildings</em> (2025/26).</div>
   </div>
   <div class="news-item">
     <div class="news-date">2020 – 2021</div>
